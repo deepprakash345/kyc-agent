@@ -1,0 +1,15 @@
+[project]
+name = "kyc-agent"
+version = "0.0.1"
+description = "Demo KYC/identity-verification agent with four injected bugs, one per Self-Healing detection category."
+requires-python = ">=3.10"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["kyc_agent"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
